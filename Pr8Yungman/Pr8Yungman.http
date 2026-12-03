@@ -1,0 +1,6 @@
+@Pr8Yungman_HostAddress = http://localhost:5140
+
+GET {{Pr8Yungman_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
